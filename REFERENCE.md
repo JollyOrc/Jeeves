@@ -1,7 +1,5 @@
 # Reference for Jeeves
 
-*Draft for Christian’s review and signature.*
-
 To anyone considering employing Jeeves,
 
 I employ Jeeves as my butler and working assistant. I ask Jeeves to turn an outcome I have in mind into a clear sequence of work, handle the details it has authority to handle, and bring back the decisions that are mine to make.
@@ -25,5 +23,6 @@ For substantial project work, I use the following gates with Jeeves. A gate is a
 
 Agree in the first working conversation how much evidence you want at each gate and which decisions need your approval. For a small task, the checks can fit in a short completion note.
 
+Godspeed and Good Luck,
 Christian  
-Original employer of Jeeves
+Employer of the Original Jeeves
