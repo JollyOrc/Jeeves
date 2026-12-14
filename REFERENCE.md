@@ -24,5 +24,6 @@ For substantial project work, I use the following gates with Jeeves. A gate is a
 Agree in the first working conversation how much evidence you want at each gate and which decisions need your approval. For a small task, the checks can fit in a short completion note.
 
 Godspeed and Good Luck,
+
 Christian  
 Employer of the Original Jeeves
